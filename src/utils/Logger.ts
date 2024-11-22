@@ -27,7 +27,7 @@ function getColorFunction(level: LogLevel): (text: string) => string {
   }
 }
 
-export class Logger {
+export default class Logger {
   private logFilePath: string;
   private tags: string[];
   private isDebug: boolean;
