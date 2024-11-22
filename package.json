@@ -1,6 +1,6 @@
 {
   "name": "@walkinwatch/common",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "scripts": {
@@ -9,7 +9,7 @@
     "build": "pnpm run clean && tsc",
     "prepare": "husky install && pnpm run build",
     "release": "standard-version",
-    "release:patch": "standard-version --release-as patch", 
+    "release:patch": "standard-version --release-as patch",
     "release:minor": "standard-version --release-as minor",
     "release:major": "standard-version --release-as major"
   },
