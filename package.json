@@ -6,7 +6,7 @@
   "scripts": {
     "start": "node dist/index.js",
     "clean": "rimraf dist",
-    "build": "pnpm run clean && tsc",
+    "build": "pnpm run clean && tsc && tsc-alias",
     "prepare": "husky install && pnpm run build",
     "release": "standard-version",
     "release:patch": "standard-version --release-as patch",
@@ -27,6 +27,7 @@
     "husky": "^9.1.7",
     "rimraf": "^5.0.5",
     "standard-version": "^9.5.0",
+    "tsc-alias": "^1.8.10",
     "typescript": "^5.3.3"
   },
   "peerDependencies": {
@@ -42,6 +43,11 @@
       "types": "./dist/utils/index.d.ts",
       "import": "./dist/utils/index.js",
       "require": "./dist/utils/index.js"
+    },
+    "./constants": {
+      "types": "./dist/constants/index.d.ts",
+      "import": "./dist/constants/index.js",
+      "require": "./dist/constants/index.js"
     },
     "./websockets": {
       "types": "./dist/websockets/index.d.ts",
