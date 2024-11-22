@@ -1,2 +1,2 @@
-export { default as WebSocketServer } from './WebSocketServer';
-export { default as WebSocketClient } from './WebSocketClient';
+export { default as WebSocketServer } from './webSocketServer';
+export { default as WebSocketClient } from './webSocketClient';

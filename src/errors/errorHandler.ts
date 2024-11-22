@@ -1,5 +1,10 @@
-import { Request, Response, NextFunction } from 'express';
-import { AppError } from './AppError';
+import {
+  NextFunction,
+  Request,
+  Response,
+} from 'express';
+
+import { AppError } from './appError';
 
 export const errorHandler = (
   err: Error | AppError,
