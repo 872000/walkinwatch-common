@@ -1,4 +1,4 @@
-import { SERVICE_NAME } from '@/constants/services';
+import { SERVICE_NAME } from '../constants/services';
 
 // Common configuration shared between REST and WebSocket
 type BaseConfig = {

@@ -7,4 +7,4 @@ export class AppError extends Error {
     super(message);
     Object.setPrototypeOf(this, AppError.prototype);
   }
-} 
+}

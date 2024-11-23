@@ -1,5 +1,6 @@
 import WebSocket, { Server as WebSocketServerInstance } from 'ws';
-import { Logger } from '@/utils';
+
+import { Logger } from '../utils';
 
 abstract class WebSocketServer {
   protected logger: Logger;

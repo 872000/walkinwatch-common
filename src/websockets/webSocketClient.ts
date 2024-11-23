@@ -1,6 +1,7 @@
-import WebSocket from 'ws';
 import { EventEmitter } from 'events';
-import { Logger } from '@/utils';
+import WebSocket from 'ws';
+
+import { Logger } from '../utils';
 
 abstract class WebSocketClient extends EventEmitter {
   protected logger: Logger;
