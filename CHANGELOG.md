@@ -2,6 +2,19 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [0.0.4](https://github.com/Walk-In-Watch/walkinwatch-common/compare/v0.0.3...v0.0.4) (2024-11-24)
+
+
+### Features
+
+* extend websocket events and logging capabilities ([355b308](https://github.com/Walk-In-Watch/walkinwatch-common/commit/355b308d949618887c5f59c869b45da5f4c3bcec))
+
+
+### Bug Fixes
+
+* **ci:** update workflow to include clean and TypeScript build steps ([6b0b66d](https://github.com/Walk-In-Watch/walkinwatch-common/commit/6b0b66dc7de703c7596d57ee1314400e202fb427))
+* **env-config:** update and simplify service configuration types ([ecece19](https://github.com/Walk-In-Watch/walkinwatch-common/commit/ecece1988954264eaa10d783b03c744b0d556ba9))
+
 ### [0.0.3](https://github.com/Walk-In-Watch/walkinwatch-common/compare/v0.0.2...v0.0.3) (2024-11-22)
 
 
