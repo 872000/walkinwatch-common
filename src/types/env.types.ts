@@ -7,6 +7,11 @@ type BaseConfig = {
 
 // Combined environment configuration
 export type EnvConfig = BaseConfig & {
+  mongo: {
+    host: string;
+    port: number;
+    database: string;
+  };
   host: {
     [key in typeof SERVICE_NAME[keyof typeof SERVICE_NAME]]: string;
   };

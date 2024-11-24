@@ -1,5 +1,5 @@
-import { promises as fsPromises } from 'fs';
 import colors from 'colors';
+import { promises as fsPromises } from 'fs';
 import path from 'path';
 
 export enum LogLevel {
@@ -8,6 +8,9 @@ export enum LogLevel {
   ERROR = 'ERROR',
   DEBUG = 'DEBUG',
   SUCCESS = 'SUCCESS',
+  INFO = 'INFO',
+  VERBOSE = 'VERBOSE',
+  SYSTEM = 'SYSTEM',
 }
 
 function getColorFunction(level: LogLevel): (text: string) => string {
@@ -22,6 +25,12 @@ function getColorFunction(level: LogLevel): (text: string) => string {
       return colors.cyan;
     case LogLevel.SUCCESS:
       return colors.green;
+    case LogLevel.INFO:
+      return colors.white;
+    case LogLevel.VERBOSE:
+      return colors.gray;
+    case LogLevel.SYSTEM:
+      return colors.magenta;
     default:
       return colors.white;
   }
@@ -41,7 +50,8 @@ export default class Logger {
   private async logMessage(
     level: LogLevel,
     message: string,
-    tags: string[] = []
+    tags: string[] = [],
+    isDebug: boolean = false
   ) {
     const timestamp = new Date().toISOString();
     const allTags = [level, ...this.tags, ...tags];
@@ -58,30 +68,42 @@ export default class Logger {
     }
 
     // If isDebug is true, log to console
-    if (this.isDebug) {
+    if (this.isDebug || isDebug) {
       const colorFn = getColorFunction(level);
       const consoleMessage = colorFn(formattedMessage.trim());
       console.log(consoleMessage);
     }
   }
 
-  public async log(message: string, tags: string[] = []) {
-    await this.logMessage(LogLevel.LOG, message, tags);
+  public async log(message: string, tags: string[] = [], isDebug = false) {
+    await this.logMessage(LogLevel.LOG, message, tags, isDebug);
   }
 
-  public async warn(message: string, tags: string[] = []) {
-    await this.logMessage(LogLevel.WARN, message, tags);
+  public async warn(message: string, tags: string[] = [], isDebug = false) {
+    await this.logMessage(LogLevel.WARN, message, tags, isDebug);
   }
 
-  public async error(message: string, tags: string[] = []) {
-    await this.logMessage(LogLevel.ERROR, message, tags);
+  public async error(message: string, tags: string[] = [], isDebug = false) {
+    await this.logMessage(LogLevel.ERROR, message, tags, isDebug);
   }
 
-  public async debug(message: string, tags: string[] = []) {
-    await this.logMessage(LogLevel.DEBUG, message, tags);
+  public async debug(message: string, tags: string[] = [], isDebug = false) {
+    await this.logMessage(LogLevel.DEBUG, message, tags, isDebug);
   }
 
-  public async success(message: string, tags: string[] = []) {
-    await this.logMessage(LogLevel.SUCCESS, message, tags);
+  public async success(message: string, tags: string[] = [], isDebug = false) {
+    await this.logMessage(LogLevel.SUCCESS, message, tags, isDebug);
+  }
+
+  public async info(message: string, tags: string[] = [], isDebug = false) {
+    await this.logMessage(LogLevel.INFO, message, tags, isDebug);
+  }
+
+  public async verbose(message: string, tags: string[] = [], isDebug = false) {
+    await this.logMessage(LogLevel.VERBOSE, message, tags, isDebug);
+  }
+
+  public async system(message: string, tags: string[] = [], isDebug = false) {
+    await this.logMessage(LogLevel.SYSTEM, message, tags, isDebug);
   }
 }
