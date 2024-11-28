@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [0.0.5](https://github.com/Walk-In-Watch/walkinwatch-common/compare/v0.0.4...v0.0.5) (2024-11-28)
+
+
+### Features
+
+* add SuccessResponse and ErrorResponse interfaces, enhance UserDTO ([6749771](https://github.com/Walk-In-Watch/walkinwatch-common/commit/6749771e31a87ebd8c38ae1ce356e6c6389e30c1))
+
 ### [0.0.4](https://github.com/Walk-In-Watch/walkinwatch-common/compare/v0.0.3...v0.0.4) (2024-11-24)
 
 
