@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [0.0.6](https://github.com/Walk-In-Watch/walkinwatch-common/compare/v0.0.5...v0.0.6) (2024-12-09)
+
+
+### Features
+
+* add appointment-related DTOs and base DTO interfaces ([81cfe51](https://github.com/Walk-In-Watch/walkinwatch-common/commit/81cfe5139b4b0d023b3e372235043f9aefbefa54))
+
 ### [0.0.5](https://github.com/Walk-In-Watch/walkinwatch-common/compare/v0.0.4...v0.0.5) (2024-11-28)
 
 
