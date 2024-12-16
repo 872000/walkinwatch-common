@@ -9,6 +9,9 @@ export interface AppointmentDTO extends BaseDTO {
   date: Date;
   timeSlot: string;
   status: AppointmentStatus;
+  waitTime?: number;
+  checkInTime?: Date;
+  serviceStartTime?: Date;
   createdAt: Date;
   updatedAt: Date;
 }
