@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [0.0.7](https://github.com/Walk-In-Watch/walkinwatch-common/compare/v0.0.6...v0.0.7) (2024-12-16)
+
+
+### Features
+
+* add optional fields for wait and service start times in AppointmentDTO ([0e3a858](https://github.com/Walk-In-Watch/walkinwatch-common/commit/0e3a8589de6e31836ecfa2076a93f04c7a51826d))
+
 ### [0.0.6](https://github.com/Walk-In-Watch/walkinwatch-common/compare/v0.0.5...v0.0.6) (2024-12-09)
 
 
