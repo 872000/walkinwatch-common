@@ -1,8 +1,13 @@
 import { SERVICE_NAME } from '../constants/services';
 
+// Shared environment modes
+export type EnvMode = 'development' | 'production' | 'test';
+
+export type LLMProviderName = 'gemini' | 'openai' | 'local';
+
 // Common configuration shared between REST and WebSocket
-type BaseConfig = {
-  env: 'development' | 'production' | 'test';
+export type BaseConfig = {
+  env: EnvMode;
 };
 
 // Combined environment configuration
@@ -26,4 +31,22 @@ export type EnvConfig = BaseConfig & {
     expiresIn: string;
   };
   allowedOrigins: string;
+  llm: {
+    provider: LLMProviderName;
+    allowFallback: boolean;
+    defaultProfile: string;
+    gemini: {
+      apiKey: string;
+      model: string;
+    };
+    openai: {
+      apiKey: string;
+      baseUrl: string;
+      model: string;
+    };
+    local: {
+      baseUrl: string;
+      model: string;
+    };
+  };
 };
