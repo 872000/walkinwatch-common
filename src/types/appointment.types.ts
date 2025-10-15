@@ -9,43 +9,47 @@ export type AppointmentStatus =
   | 'NO_SHOW';
 
 export interface AppointmentDTO extends BaseDTO {
-  id: string;
   clinicId: string;
   createdBy: string;
-  patientName: string;
-  provider: string;
-  reason: string;
+  patientId?: string | null;
   startTime: Date;
   durationMinutes: number;
   status: AppointmentStatus;
-  contactInfo?: string;
-  notes?: string;
   waitTime?: number;
-  checkInTime?: Date;
-  serviceStartTime?: Date;
+  providerId?: string | null;
+  reasonCode?: string | null;
+  notes?: string | null;
+  contactInfo?: string | null;
+  checkInTime?: Date | null;
+  serviceStartTime?: Date | null;
+  patientName?: string;
+  providerName?: string | null;
 }
 
 export interface CreateAppointmentDTO extends BaseCreateDTO {
   clinicId: string;
-  patientName: string;
-  provider: string;
-  reason: string;
-  startTime: Date;
+  startTime: string;
+  patientId?: string;
+  providerId?: string | null;
+  reasonCode?: string | null;
+  notes?: string | null;
   durationMinutes?: number;
-  contactInfo?: string;
-  notes?: string;
+  contactInfo?: string | null;
 }
 
 export interface UpdateAppointmentDTO extends BaseUpdateDTO {
-  patientName?: string;
-  provider?: string;
-  reason?: string;
+  clinicId?: string;
   startTime?: string;
   durationMinutes?: number;
   status?: AppointmentStatus;
-  contactInfo?: string;
-  notes?: string;
+  patientId?: string | null;
+  providerId?: string | null;
+  reasonCode?: string | null;
+  notes?: string | null;
+  contactInfo?: string | null;
   waitTime?: number;
-  checkInTime?: Date;
-  serviceStartTime?: Date;
+  checkInTime?: Date | null;
+  serviceStartTime?: Date | null;
+  patientName?: string;
+  providerName?: string | null;
 }
