@@ -1,5 +1,27 @@
 import { BaseCreateDTO, BaseDTO, BaseUpdateDTO } from './base.types';
 
+export interface ClinicLocation {
+  latitude: number;
+  longitude: number;
+}
+
+export interface ClinicAvailabilitySlot {
+  date: string;
+  time: string;
+  isAvailable: boolean;
+}
+
+export interface ClinicMetadata {
+  location?: ClinicLocation | null;
+  waitTimeMinutes?: number | null;
+  rating?: number | null;
+  numberOfRatings?: number | null;
+  imageUrl?: string | null;
+  services?: string[] | null;
+  isOpen?: boolean | null;
+  availableTimeSlots?: ClinicAvailabilitySlot[] | null;
+}
+
 export interface ClinicDTO extends BaseDTO {
   code: string;
   name: string;
@@ -12,6 +34,7 @@ export interface ClinicDTO extends BaseDTO {
   postalCode?: string | null;
   country?: string | null;
   isActive: boolean;
+  metadata?: ClinicMetadata | null;
 }
 
 export interface CreateClinicDTO extends BaseCreateDTO {
@@ -26,6 +49,7 @@ export interface CreateClinicDTO extends BaseCreateDTO {
   postalCode?: string | null;
   country?: string | null;
   isActive?: boolean;
+  metadata?: ClinicMetadata | null;
 }
 
 export interface UpdateClinicDTO extends BaseUpdateDTO {
@@ -39,4 +63,5 @@ export interface UpdateClinicDTO extends BaseUpdateDTO {
   postalCode?: string | null;
   country?: string | null;
   isActive?: boolean;
+  metadata?: ClinicMetadata | null;
 }
