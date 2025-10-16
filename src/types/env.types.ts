@@ -49,4 +49,8 @@ export type EnvConfig = BaseConfig & {
       model: string;
     };
   };
+  appointments: {
+    maxDaysInAdvance: number;
+    quickSelectDays: number;
+  };
 };

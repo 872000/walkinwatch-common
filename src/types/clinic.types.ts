@@ -20,6 +20,7 @@ export interface ClinicMetadata {
   services?: string[] | null;
   isOpen?: boolean | null;
   availableTimeSlots?: ClinicAvailabilitySlot[] | null;
+  bookingHorizonDays?: number | null;
 }
 
 export interface ClinicDTO extends BaseDTO {
