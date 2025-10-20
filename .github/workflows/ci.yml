@@ -2,11 +2,7 @@ name: Build
 
 on:
   push:
-    paths:
-      - 'walkinwatch-common/**'
   pull_request:
-    paths:
-      - 'walkinwatch-common/**'
   workflow_dispatch:
 
 concurrency:
