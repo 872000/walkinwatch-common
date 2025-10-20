@@ -25,6 +25,7 @@
     "@types/express": "^4.17.21",
     "husky": "^9.1.7",
     "rimraf": "^5.0.5",
+    "tsc-alias": "^1.8.10",
     "standard-version": "^9.5.0",
     "typescript": "^5.3.3"
   },
