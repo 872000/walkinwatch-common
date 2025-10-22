@@ -56,7 +56,7 @@ export type EnvConfig = BaseConfig & {
     maxDaysInAdvance: number;
     quickSelectDays: number;
   };
-  email?: {
+  email: {
     enabled: boolean;
     host: string;
     port: number;
