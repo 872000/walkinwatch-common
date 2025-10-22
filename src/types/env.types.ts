@@ -16,6 +16,9 @@ export type EnvConfig = BaseConfig & {
     host: string;
     port: number;
     database: string;
+    connectionString?: string;
+    username?: string;
+    password?: string;
   };
   host: {
     [key in typeof SERVICE_NAME[keyof typeof SERVICE_NAME]]: string;
@@ -53,7 +56,7 @@ export type EnvConfig = BaseConfig & {
     maxDaysInAdvance: number;
     quickSelectDays: number;
   };
-  email: {
+  email?: {
     enabled: boolean;
     host: string;
     port: number;
