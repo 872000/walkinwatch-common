@@ -4,6 +4,7 @@ import { SERVICE_NAME } from '../constants/services';
 export type EnvMode = 'development' | 'production' | 'test';
 
 export type LLMProviderName = 'gemini' | 'openai' | 'local';
+export type StorageProviderName = 'local' | 'gcs';
 
 // Common configuration shared between REST and WebSocket
 export type BaseConfig = {
@@ -12,6 +13,19 @@ export type BaseConfig = {
 
 // Combined environment configuration
 export type EnvConfig = BaseConfig & {
+  storage: {
+    provider: StorageProviderName;
+    bucket?: string;
+    publicBaseUrl?: string;
+    uploadPrefix: string;
+    signedUrlTtlSeconds: number;
+    cacheControl: string;
+    uploadsRoot: string;
+    credentials?: {
+      keyFilename?: string;
+      json?: string;
+    };
+  };
   mongo: {
     host: string;
     port: number;
