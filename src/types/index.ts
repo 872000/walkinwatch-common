@@ -10,3 +10,4 @@ export * from './auth.types';
 export * from './serialization.types';
 export * from './api.types';
 export * from './clinic.types';
+export * from './session.types';
