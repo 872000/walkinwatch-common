@@ -33,6 +33,11 @@ export type EnvConfig = BaseConfig & {
     secret: string;
     expiresIn: string;
   };
+  session: {
+    accessTokenTtlMs: number;
+    refreshTokenTtlMs: number;
+    idleTimeoutMs: number;
+  };
   allowedOrigins: string;
   llm: {
     provider: LLMProviderName;
