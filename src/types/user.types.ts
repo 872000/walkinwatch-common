@@ -6,6 +6,7 @@ export type UserDTO = {
   roles?: string[];
   passwordHash?: string;
   lastLogin?: Date;
+  profileImageUrl?: string | null;
 };
 
 export type UserRegistrationDTO = {
