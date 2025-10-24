@@ -13,6 +13,7 @@ export interface AuthUser {
   email: string;
   roles: string[];
   isAdmin?: boolean;
+  profileImageUrl?: string | null;
 }
 
 export interface AuthResponse {
