@@ -7,6 +7,8 @@ export type UserDTO = {
   passwordHash?: string;
   lastLogin?: Date;
   profileImageUrl?: string | null;
+   expiresAt?: Date;
+  token?: string;
 };
 
 export type UserRegistrationDTO = {
