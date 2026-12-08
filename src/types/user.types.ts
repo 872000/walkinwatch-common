@@ -4,10 +4,11 @@ export type UserDTO = {
   email: string;
   isAdmin?: boolean;
   roles?: string[];
-  token?: string;
   passwordHash?: string;
   lastLogin?: Date;
-  expiresAt?: Date;
+  profileImageUrl?: string | null;
+   expiresAt?: Date;
+  token?: string;
 };
 
 export type UserRegistrationDTO = {

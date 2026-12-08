@@ -75,35 +75,35 @@ export default class Logger {
     }
   }
 
-  public async log(message: string, tags: string[] = [], isDebug = false) {
-    await this.logMessage(LogLevel.LOG, message, tags, isDebug);
+  public log(message: string, tags: string[] = [], isDebug = false): void {
+    void this.logMessage(LogLevel.LOG, message, tags, isDebug);
   }
 
-  public async warn(message: string, tags: string[] = [], isDebug = false) {
-    await this.logMessage(LogLevel.WARN, message, tags, isDebug);
+  public warn(message: string, tags: string[] = [], isDebug = false): void {
+    void this.logMessage(LogLevel.WARN, message, tags, isDebug);
   }
 
-  public async error(message: string, tags: string[] = [], isDebug = false) {
-    await this.logMessage(LogLevel.ERROR, message, tags, isDebug);
+  public error(message: string, tags: string[] = [], isDebug = false): void {
+    void this.logMessage(LogLevel.ERROR, message, tags, isDebug);
   }
 
-  public async debug(message: string, tags: string[] = [], isDebug = false) {
-    await this.logMessage(LogLevel.DEBUG, message, tags, isDebug);
+  public debug(message: string, tags: string[] = [], isDebug = false): void {
+    void this.logMessage(LogLevel.DEBUG, message, tags, isDebug);
   }
 
-  public async success(message: string, tags: string[] = [], isDebug = false) {
-    await this.logMessage(LogLevel.SUCCESS, message, tags, isDebug);
+  public success(message: string, tags: string[] = [], isDebug = false): void {
+    void this.logMessage(LogLevel.SUCCESS, message, tags, isDebug);
   }
 
-  public async info(message: string, tags: string[] = [], isDebug = false) {
-    await this.logMessage(LogLevel.INFO, message, tags, isDebug);
+  public info(message: string, tags: string[] = [], isDebug = false): void {
+    void this.logMessage(LogLevel.INFO, message, tags, isDebug);
   }
 
-  public async verbose(message: string, tags: string[] = [], isDebug = false) {
-    await this.logMessage(LogLevel.VERBOSE, message, tags, isDebug);
+  public verbose(message: string, tags: string[] = [], isDebug = false): void {
+    void this.logMessage(LogLevel.VERBOSE, message, tags, isDebug);
   }
 
-  public async system(message: string, tags: string[] = [], isDebug = false) {
-    await this.logMessage(LogLevel.SYSTEM, message, tags, isDebug);
+  public system(message: string, tags: string[] = [], isDebug = false): void {
+    void this.logMessage(LogLevel.SYSTEM, message, tags, isDebug);
   }
 }
