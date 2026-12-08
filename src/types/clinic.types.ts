@@ -23,6 +23,29 @@ export interface ClinicMetadata {
   bookingHorizonDays?: number | null;
 }
 
+/**
+ * One clinic entry in the realtime clinics_update websocket payload.
+ * Mirrors the backend's ClinicListingPayload (socketServer.ts) exactly;
+ * the web client's ClinicWebsocketClient consumes this shape.
+ */
+export interface ClinicRealtimeListing {
+  id: string;
+  name: string;
+  waitTime: string;
+  distance: string;
+  timezone: string;
+  coordinate: ClinicLocation;
+  rating: number;
+  numberOfRatings: number;
+  imageURL: string | null;
+  address: string;
+  isOpen: boolean;
+  services: string[];
+  phoneNumber: string;
+  availableTimeSlots: ClinicAvailabilitySlot[];
+  bookingHorizonDays: number | null;
+}
+
 export interface ClinicDTO extends BaseDTO {
   code: string;
   name: string;
