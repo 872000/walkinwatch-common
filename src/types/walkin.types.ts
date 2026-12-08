@@ -95,7 +95,11 @@ export interface WalkInTicketDTO extends BaseDTO {
   token: string;
   priority: WalkInPriority;
   issuedAt: Date;
-  slotId: string;
+  /**
+   * Clinic time slot occupied by this ticket. Plain walk-ins may not
+   * occupy a booked slot, so the backend stores and returns null.
+   */
+  slotId: string | null;
 
   /** NEW — needed for Appointment->Queue flow */
   sourceType?: 'WALK_IN' | 'APPOINTMENT';
